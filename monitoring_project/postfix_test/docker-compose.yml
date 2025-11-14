@@ -1,0 +1,18 @@
+version: '3.8'
+services:
+  postfix:
+    image: mwader/postfix-relay:latest
+    container_name: postfix_test
+    hostname: mail.example.com # Cambia esto por un hostname de prueba
+    ports:
+      - "25:25"   # SMTP estándar
+      - "587:587" # SMTP Submission (para clientes)
+    environment:
+      - POSTFIX_MYHOSTNAME=mail.example.com
+      - POSTFIX_MYNETWORKS=127.0.0.0/8,172.16.0.0/12,192.168.0.0/16
+      - POSTFIX_INET_PROTOCOLS=all
+      - POSTFIX_MYORIGIN=mail.example.com
+    dns:
+      - 8.8.8.8 # Servidor DNS público de Google
+      - 8.8.4.4 # Servidor DNS público alternativo de Google
+    restart: unless-stopped

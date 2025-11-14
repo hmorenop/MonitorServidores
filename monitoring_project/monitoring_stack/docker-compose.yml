@@ -1,0 +1,70 @@
+version: '3.8'
+
+services:
+  influxdb:
+    image: influxdb:1.8
+    container_name: influxdb
+    ports:
+      - "8086:8086"
+    volumes:
+      - influxdb_data:/var/lib/influxdb
+    environment:
+      - INFLUXDB_DB=postfix_metrics
+      - INFLUXDB_ADMIN_USER=monitor123
+      - INFLUXDB_ADMIN_PASSWORD=monitor123
+      - INFLUXDB_USER=monitor123
+      - INFLUXDB_USER_PASSWORD=monitor123
+    restart: unless-stopped
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    ports:
+      - "3001:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+    environment:
+      - GF_SECURITY_ADMIN_USER=monitor123
+      - GF_SECURITY_ADMIN_PASSWORD=monitor123
+      - GF_USERS_ALLOW_SIGN_UP=false
+    depends_on:
+      - influxdb
+    restart: unless-stopped
+
+  postfix:
+    image: mwader/postfix-relay:latest
+    container_name: postfix_test
+    hostname: mail.example.com
+    ports:
+      - "2525:25"
+      - "587:587"
+    environment:
+      - POSTFIX_MYHOSTNAME=mail.example.com
+      - POSTFIX_MYNETWORKS=127.0.0.0/8,172.16.0.0/12,192.168.0.0/16
+      - POSTFIX_INET_PROTOCOLS=all
+      - POSTFIX_MYORIGIN=mail.example.com
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    restart: unless-stopped
+
+  postfix_log_parser:
+    build: .
+    container_name: postfix_log_parser
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - INFLUXDB_HOST=influxdb
+      - INFLUXDB_PORT=8086
+      - INFLUXDB_DB=postfix_metrics
+      - INFLUXDB_USER=monitor123
+      - INFLUXDB_PASSWORD=monitor123
+      - POSTFIX_CONTAINER_NAME=postfix_test
+    depends_on:
+      - influxdb
+      - postfix
+    restart: unless-stopped
+
+volumes:
+  influxdb_data:
+  grafana_data:

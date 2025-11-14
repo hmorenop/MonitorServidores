@@ -1,0 +1,669 @@
+% Uso CPU,CPU_Idle (%),% Uso Memoria RAM,RAM_Total (MB),RAM_Usada (MB),% Uso Disco,Disco_Total (GB),Disco_Usado (GB),Hilos,Observaciones,Procesos,Servidor,IP,Fecha
+100.0,0.0,12.7,1967,250,6.4,47.0,3.0,104,CPU >80%,"PID  PPID %CPU %MEM CMD
+19888   954  5.0  0.3 sshd: monitoreo [priv]
+  538     1  0.1  0.2 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   13     2  0.0  0.0 [kdevtmpfs]
+   14     2  0.0  0.0 [netns]
+   15     2  0.0  0.0 [khungtaskd]",gestionIp,192.168.0.21,2025-10-17 09:56:47
+2.0,98.0,9.0,11853,1064,94.3,70.0,66.0,126,Disco >80%,"PID  PPID %CPU %MEM CMD
+ 1142   851  0.1  0.6 php-fpm: pool www
+ 1143   851  0.1  0.6 php-fpm: pool www
+ 1144   851  0.1  0.7 php-fpm: pool www
+ 1145   851  0.1  0.6 php-fpm: pool www
+ 1147   851  0.1  0.7 php-fpm: pool www
+ 7420   851  0.1  0.7 php-fpm: pool www
+ 7504   851  0.1  0.5 php-fpm: pool www
+ 7505   851  0.1  0.7 php-fpm: pool www
+12831   851  0.1  0.4 php-fpm: pool www
+17511   851  0.1  0.6 php-fpm: pool www
+17512   851  0.1  0.7 php-fpm: pool www
+25889   851  0.1  0.6 php-fpm: pool www
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]",Narvi,192.168.0.2,2025-10-17 09:56:47
+7.0,93.0,7.9,1998,158,6.0,50.0,3.0,120,Recursos OK,"PID  PPID %CPU %MEM CMD
+ 6066  1051 13.0  0.3 sshd: root@notty
+  694     1  0.1  0.4 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",phpMyAdmin,192.168.0.16,2025-10-17 09:56:47
+3.0,97.0,8.6,15729,1358,37.2,43.0,16.0,143,Recursos OK,"PID  PPID %CPU %MEM CMD
+13076  2440 19.0  0.0 sshd: monitoreo [priv]
+ 8301     1  0.2  6.4 /opt/jdks/jdk1.7.0_80/bin/java -Djava.util.logging.config.file=/srv/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Duser.timezone=America/Santiago -Djava.awt.headless=true -Xms1g -Xmx2g -XX:MaxPermSize=1g -Djava.security.auth.login.config=/srv/tomcat/conf/LoginSq_v0.1.3.conf -Djdk.tls.client.protocols=TLSv1.2 -Dhttps.protocols=TLSv1.2 -Djdk.tls.ephemeralDHKeySize=2048 -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dignore.endorsed.dirs= -classpath /srv/tomcat/bin/bootstrap.jar:/srv/tomcat/bin/tomcat-juli.jar -Dcatalina.base=/srv/tomcat -Dcatalina.home=/srv/tomcat -Djava.io.tmpdir=/srv/tomcat/temp org.apache.catalina.startup.Bootstrap start
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",Telesto,192.168.0.25,2025-10-17 09:56:47
+Fallo de conexión: invalid literal for int() with base 10: '',,,,,,,,,,,Pandora,192.168.0.67,2025-10-17 09:56:47
+3.0,97.0,11.2,15729,1762,24.4,41.0,10.0,160,Recursos OK,"PID  PPID %CPU %MEM CMD
+16917  1912 19.0  0.0 sshd: monitoreo [priv]
+10719     1  0.6  8.1 /opt/jres/jdk1.6.0_45/bin/java -Djava.util.logging.config.file=/srv/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Duser.timezone=America/Santiago -Djava.awt.headless=true -Xms1g -Xmx6g -XX:MaxPermSize=2g -Djava.security.auth.login.config=/srv/tomcat/conf/LoginSq_v0.1.3.conf -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -Djava.rmi.server.hostname=temisto.superir.cl -Dcom.sun.management.jmxremote.local.only=false -Djdk.tls.ephemeralDHKeySize=2048 -Djava.endorsed.dirs=/srv/tomcat/endorsed -classpath /srv/tomcat/bin/bootstrap.jar -Dcatalina.base=/srv/tomcat -Dcatalina.home=/srv/tomcat -Djava.io.tmpdir=/srv/tomcat/temp org.apache.catalina.startup.Bootstrap start
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",Temisto,192.168.0.23,2025-10-17 09:56:47
+6.1,93.9,5.3,7821,412,58.0,50.0,29.0,199,Recursos OK,"PID  PPID %CPU %MEM CMD
+16227  1200  7.0  0.0 sshd: monitoreo [priv]
+16202  9599  1.5  0.3 /usr/sbin/httpd -DFOREGROUND
+16204  9599  1.4  0.3 /usr/sbin/httpd -DFOREGROUND
+16210  9599  1.4  0.3 /usr/sbin/httpd -DFOREGROUND
+16206  9599  1.2  0.3 /usr/sbin/httpd -DFOREGROUND
+16024  9599  1.0  0.5 /usr/sbin/httpd -DFOREGROUND
+16080  9599  1.0  0.5 /usr/sbin/httpd -DFOREGROUND
+15919  9599  0.9  0.5 /usr/sbin/httpd -DFOREGROUND
+16026  9599  0.8  0.5 /usr/sbin/httpd -DFOREGROUND
+  932     1  0.1  0.0 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]",backend3,192.168.31.23,2025-10-17 09:56:47
+2.9,97.1,68.7,15885,10915,6.0,50.0,3.0,147,Recursos OK,"PID  PPID %CPU %MEM CMD
+14839  1287 30.0  0.0 sshd: monitoreo [priv]
+32445 32354  3.5 59.1 java -D[Standalone] -server -Duser.timezone=America/Santiago -Xms8192m -Xmx10240m -XX:MaxPermSize=6144m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.2,TLSv1.1 -Djdk.tls.client.protocols=TLSv1.2,TLSv1.1 -Ddeployment.security.SSLv3=false -Ddeployment.security.TLSv1=false -Ddeployment.security.TLSv1.1=true -Ddeployment.security.TLSv1.2=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+27839 27817  0.8  0.0 htop
+  867     1  0.1  0.0 /usr/bin/vmtoolsd
+  943     1  0.1  0.0 /usr/sbin/NetworkManager --no-daemon
+23944 23943  0.1  3.1 /home/superir/jdks/jdk-21.0.2/bin/java -jar /home/superir/mailSuperir/mailSuperir.jar
+32398 32397  0.1  1.7 /home/superir/jdks/jdk-21.0.2/bin/java -jar /home/superir/claveunicaClient/claveunicaclient.jar
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]",app3,192.168.31.102,2025-10-17 09:56:47
+6.0,94.0,12.1,15885,1921,72.5,4086.0,2964.0,183,Recursos OK,"PID  PPID %CPU %MEM CMD
+14258  1140 20.0  0.0 sshd: monitoreo [priv]
+14262 14258  1.0  0.0 sshd: monitoreo@notty
+ 1667  1246  0.1  9.9 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --log-error=/var/log/mysqld.log --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/lib/mysql/mysql.sock
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",Tetis,192.168.0.91,2025-10-17 09:56:47
+11.8,88.2,10.3,5669,584,5.4,56.0,3.0,181,Recursos OK,"PID    PPID %CPU %MEM CMD
+ 268274       1  5.0  0.2 /usr/lib/systemd/systemd --user
+ 268269     821  3.0  0.2 sshd: monitoreo [priv]
+ 268156       2  0.1  0.0 [kworker/0:2-events]
+      1       0  0.0  0.2 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+      2       0  0.0  0.0 [kthreadd]
+      3       2  0.0  0.0 [rcu_gp]
+      4       2  0.0  0.0 [rcu_par_gp]
+      5       2  0.0  0.0 [slub_flushwq]
+      6       2  0.0  0.0 [netns]
+      8       2  0.0  0.0 [kworker/0:0H-events_highpri]
+     10       2  0.0  0.0 [mm_percpu_wq]
+     12       2  0.0  0.0 [rcu_tasks_kthre]
+     13       2  0.0  0.0 [rcu_tasks_rude_]
+     14       2  0.0  0.0 [rcu_tasks_trace]",Leda,192.168.0.24,2025-10-17 09:56:47
+0.0,100.0,18.2,23780,4333,340.0,10.0,34.0,240,Disco >80%,"PID  PPID %CPU %MEM CMD
+28424  1705  2.0  0.0 sshd: monitoreo [priv]
+28481 28472  1.0  0.0 ps -eo pid,ppid,%cpu,%mem,cmd --sort=-%cpu
+ 9268  9217  0.1  9.7 java -D[Standalone] -server -Xms6144m -Xmx8192m -XX:MaxPermSize=4096m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone -c standalone.xml -Duser.language=es
+    1     0  0.0  0.0 /sbin/init
+    2     0  0.0  0.0 [kthreadd]
+    3     2  0.0  0.0 [migration/0]
+    4     2  0.0  0.0 [ksoftirqd/0]
+    5     2  0.0  0.0 [stopper/0]
+    6     2  0.0  0.0 [watchdog/0]
+    7     2  0.0  0.0 [migration/1]
+    8     2  0.0  0.0 [stopper/1]
+    9     2  0.0  0.0 [ksoftirqd/1]
+   10     2  0.0  0.0 [watchdog/1]
+   11     2  0.0  0.0 [migration/2]",app1,192.168.31.105,2025-10-17 09:56:47
+13.0,87.0,4.4,3950,174,10.0,20.0,2.0,116,Recursos OK,"PID  PPID %CPU %MEM CMD
+26138  1058 28.5  0.1 sshd: monitoreo [priv]
+26142 26138  2.0  0.0 sshd: monitoreo@notty
+  697     1  0.1  0.2 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",correo.squiebras.gob.cl,192.168.0.20,2025-10-17 09:56:47
+1.0,99.0,43.2,16045,6939,82.6,46.0,38.0,235,Disco >80%,"PID  PPID %CPU %MEM CMD
+20435  1211  3.0  0.0 sshd: monitoreo [priv]
+15129 15088  1.9 32.1 java -D[Standalone] -server -Xms3072m -Xmx4096m -XX:MaxPermSize=2048m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+20271 20269  0.1  0.0 sshd: superir@pts/0
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",App1testing,192.168.10.4,2025-10-17 09:56:48
+2.0,98.0,3.8,7981,303,22.2,9.0,2.0,216,Recursos OK,"PID  PPID %CPU %MEM CMD
+ 3359  1171 17.0  0.0 sshd: monitoreo [priv]
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]
+   16     2  0.0  0.0 [kworker/1:0H]",Testing Superir,192.168.10.14,2025-10-17 09:56:48
+3.0,97.0,8.5,15885,1345,88.4,490.0,433.0,104,Disco >80%,"PID  PPID %CPU %MEM CMD
+16442   928 21.0  0.0 sshd: monitoreo [priv]
+11103 10888  1.8  6.9 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --log-error=/var/log/mysqld.log --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/lib/mysql/mysql.sock
+16185     2  0.1  0.0 [kworker/1:0H]
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",Ganimedes,192.168.0.22,2025-10-17 09:56:48
+3.0,97.0,50.2,23347,11730,57.1,56.0,32.0,182,Recursos OK,"PID  PPID %CPU %MEM CMD
+ 3769  1070 14.0  0.0 sshd: monitoreo [priv]
+22484 22440 11.4 47.4 java -D[Standalone] -server -Duser.timezone=America/Santiago -Xms8192m -Xmx10240m -XX:MaxPermSize=6144m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+ 3773  3769  1.0  0.0 sshd: monitoreo@notty
+22680 22606  0.7  0.0 htop
+ 3558 19131  0.6  0.0 /usr/sbin/httpd -DFOREGROUND
+ 3510 19131  0.4  0.0 /usr/sbin/httpd -DFOREGROUND
+  683     1  0.2  0.0 /usr/sbin/NetworkManager --no-daemon
+ 3226 19131  0.2  0.0 /usr/sbin/httpd -DFOREGROUND
+    9     2  0.1  0.0 [rcu_sched]
+  593     1  0.1  0.0 /usr/bin/vmtoolsd
+ 3667 19131  0.1  0.0 /usr/sbin/httpd -DFOREGROUND
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]",app4,163.247.126.31,2025-10-17 09:56:48
+100.0,0.0,12.0,3906,468,6.1,115.0,7.0,170,CPU >80%,"PID    PPID %CPU %MEM CMD
+  99939       1 92.3  0.8 /usr/bin/python3 /usr/lib/ubuntu-release-upgrader/check-new-release -q
+  84365       1  0.0  1.0 /home/pisee/PISEE2_2025/NodoV2 start
+  99195       2  0.0  0.0 [kworker/0:1-events]
+     16       2  0.0  0.0 [rcu_preempt]
+  99620       2  0.0  0.0 [kworker/1:0-events]
+    417       1  0.0  0.6 /sbin/multipathd -d -s
+    586       1  0.0  0.2 /lib/systemd/systemd-networkd
+  99915       2  0.0  0.0 [kworker/u4:1-events_power_efficient]
+  99808       2  0.0  0.0 [kworker/u4:0-events_power_efficient]
+  99805       2  0.0  0.0 [kworker/u4:3-events_power_efficient]
+     34       2  0.0  0.0 [kcompactd0]
+      1       0  0.0  0.3 /sbin/init
+    375       1  0.0  0.4 /lib/systemd/systemd-journald
+  95602   95581  0.0  0.1 sshd: pisee@pts/0",Pisee Testing,192.168.10.30,2025-10-17 09:56:48
+3.0,97.0,15.2,7982,1215,88.9,99.0,88.0,180,Disco >80%,"PID  PPID %CPU %MEM CMD
+19458  1146 18.0  0.0 sshd: monitoreo [priv]
+ 1398  1165  0.4 12.7 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --log-error=/var/log/mysqld.log --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/lib/mysql/mysql.sock
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",Db1,192.168.10.3,2025-10-17 09:56:48
+12.0,88.0,8.1,1999,161,22.7,22.0,5.0,93,Recursos OK,"PID  PPID %CPU %MEM CMD
+26999   877 11.0  0.3 sshd: monitoreo [priv]
+  534     1  0.1  0.5 /usr/sbin/NetworkManager --no-daemon
+20241     1  0.1  0.2 /usr/bin/vmtoolsd
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   13     2  0.0  0.0 [kdevtmpfs]
+   14     2  0.0  0.0 [netns]",Pollux,192.168.0.92,2025-10-17 09:56:48
+Fallo de conexión: [Errno None] Unable to connect to port 22 on 192.168.0.72,,,,,,,,,,,Ocean,192.168.0.72,2025-10-17 09:56:48
+2.8,97.2,54.1,15735,8517,6.3,191.0,12.0,339,Recursos OK,"PID    PPID %CPU %MEM CMD
+4120191       1  9.0  0.0 /usr/lib/systemd/systemd --user
+4028425 4028419  5.9  5.8 sidekiq 7.1.6 queues:default,mailers [0 of 20 busy]
+4120186     948  3.0  0.0 sshd: monitoreo [priv]
+   1121    1072  1.3  2.9 /opt/gitlab/embedded/bin/prometheus --web.listen-address=localhost:9090 --storage.tsdb.path=/var/opt/gitlab/prometheus/data --config.file=/var/opt/gitlab/prometheus/prometheus.yml
+   1088    1070  1.0  0.2 /opt/gitlab/embedded/bin/ruby /opt/gitlab/embedded/bin/gitlab-exporter web -c /var/opt/gitlab/gitlab-exporter/gitlab-exporter.yml
+4120201 4120186  1.0  0.0 sshd: monitoreo@notty
+   1086    1082  0.8  0.1 /opt/gitlab/embedded/bin/postgres_exporter --no-collector.stat_user_tables --collector.postmaster --web.listen-address=localhost:9187 --extend.query-path=/var/opt/gitlab/postgres-exporter/queries.yaml
+4028427 4028419  0.6  0.4 sidekiq_exporter
+   1125    1071  0.5  0.1 /opt/gitlab/embedded/bin/redis_exporter --web.listen-address=localhost:9121 --redis.addr=unix:///var/opt/gitlab/redis/redis.socket
+   1100    1055  0.4  0.1 /opt/gitlab/embedded/bin/redis-server unixsocket:/var/opt/gitlab/redis/redis.socket
+   1659    1114  0.4  0.5 postgres: gitlab-psql gitlabhq_production [local] idle
+   1329    1111  0.3  1.5 /opt/gitlab/embedded/bin/gitaly serve /var/opt/gitlab/gitaly/config.toml
+   1667    1114  0.2  0.2 postgres: gitlab gitlabhq_production [local] idle
+2244451    1074  0.2  6.5 puma: cluster worker 4: 1074 [gitlab-puma-worker]",Tione.superir.cl,192.168.0.114,2025-10-17 09:56:48
+7.4,92.6,87.0,11443,9950,20.0,50.0,10.0,154,RAM >80%,"PID  PPID %CPU %MEM CMD
+12510  1292  8.0  0.0 sshd: monitoreo [priv]
+20117 20073  6.6 82.1 java -D[Standalone] -server -Duser.timezone=America/Santiago -Xms8192m -Xmx10240m -XX:MaxPermSize=6144m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+19771 19741  0.6  0.0 htop
+12514 12510  0.5  0.0 sshd: monitoreo@notty
+  851     1  0.1  0.0 /usr/bin/vmtoolsd
+  943     1  0.1  0.0 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]",app2,192.168.31.101,2025-10-17 09:56:48
+0.2,99.8,10.7,15886,1700,54.5,22.0,12.0,192,Recursos OK,"PID  PPID %CPU %MEM CMD
+19695  1206  3.5  0.0 sshd: monitoreo [priv]
+ 2482  1307  0.5  9.4 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql/data --plugin-dir=/usr/lib64/mysql/plugin --user=mysql --log-error=/var/lib/mysql/log/mysql-error.log --open-files-limit=65535 --pid-file=/var/lib/mysql/mysql.pid --socket=/var/lib/mysql/mysql.sock
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 21
+    2     0  0.0  0.0 [kthreadd]
+    3     2  0.0  0.0 [ksoftirqd/0]
+    5     2  0.0  0.0 [kworker/0:0H]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [watchdog/0]
+   11     2  0.0  0.0 [watchdog/1]
+   12     2  0.0  0.0 [migration/1]
+   13     2  0.0  0.0 [ksoftirqd/1]
+   15     2  0.0  0.0 [kworker/1:0H]",DB01_RECOVERY,192.168.0.59,2025-10-17 09:56:49
+Fallo de conexión: [Errno None] Unable to connect to port 22 on 192.168.0.7,,,,,,,,,,,Surtur,192.168.0.7,2025-10-17 09:56:49
+50.0,50.0,10.7,7932,849,5.7,194.0,11.0,172,Recursos OK,"PID    PPID %CPU %MEM CMD
+ 744641       1  100  1.0 /usr/bin/python3 /usr/lib/ubuntu-release-upgrader/check-new-release -q
+ 744586       1 10.3  0.1 /lib/systemd/systemd --user
+ 744583    2618  4.8  0.1 sshd: monitoreo [priv]
+ 744699  744583  1.8  0.0 sshd: monitoreo@notty
+    912       1  0.1  0.1 /usr/bin/vmtoolsd
+ 482908  482907  0.0  0.5 /home/pisee/SUPERIR/NodoV2 start
+     16       2  0.0  0.0 [rcu_preempt]
+    384       1  0.0  0.3 /sbin/multipathd -d -s
+ 727774       2  0.0  0.0 [kworker/2:1-events]
+ 743196       2  0.0  0.0 [kworker/0:3-mm_percpu_wq]
+    847       1  0.0  0.0 ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+ 744563       2  0.0  0.0 [kworker/u8:1-events_power_efficient]
+   1569       1  0.0  1.9 /usr/libexec/fwupd/fwupd
+ 744456       2  0.0  0.0 [kworker/u8:2-writeback]",Pisee,163.247.126.110,2025-10-17 09:56:49
+Fallo de conexión: [Errno None] Unable to connect to port 22 on 192.168.0.44,,,,,,,,,,,Prometheus,192.168.0.44,2025-10-17 09:56:50
+12.0,88.0,12.7,1967,250,6.4,47.0,3.0,104,Recursos OK,"PID  PPID %CPU %MEM CMD
+  538     1  0.1  0.2 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   13     2  0.0  0.0 [kdevtmpfs]
+   14     2  0.0  0.0 [netns]
+   15     2  0.0  0.0 [khungtaskd]
+   16     2  0.0  0.0 [writeback]",gestionIp,192.168.0.21,2025-10-17 10:06:51
+2.0,98.0,9.0,11853,1065,94.3,70.0,66.0,126,Disco >80%,"PID  PPID %CPU %MEM CMD
+14265   836  5.0  0.0 sshd: monitoreo [priv]
+14267 14265  1.0  0.0 sshd: monitoreo@notty
+ 1142   851  0.1  0.6 php-fpm: pool www
+ 1143   851  0.1  0.6 php-fpm: pool www
+ 1144   851  0.1  0.7 php-fpm: pool www
+ 1145   851  0.1  0.6 php-fpm: pool www
+ 1147   851  0.1  0.7 php-fpm: pool www
+ 7420   851  0.1  0.7 php-fpm: pool www
+ 7504   851  0.1  0.5 php-fpm: pool www
+ 7505   851  0.1  0.7 php-fpm: pool www
+12831   851  0.1  0.4 php-fpm: pool www
+17511   851  0.1  0.6 php-fpm: pool www
+17512   851  0.1  0.7 php-fpm: pool www
+25889   851  0.1  0.6 php-fpm: pool www",Narvi,192.168.0.2,2025-10-17 10:06:51
+3.1,96.9,5.7,7821,444,58.0,50.0,29.0,202,Recursos OK,"PID  PPID %CPU %MEM CMD
+16940  1200  6.0  0.0 sshd: monitoreo [priv]
+16936  9599  2.9  0.3 /usr/sbin/httpd -DFOREGROUND
+16789  9599  1.1  0.5 /usr/sbin/httpd -DFOREGROUND
+16792  9599  0.9  0.5 /usr/sbin/httpd -DFOREGROUND
+16828  9599  0.7  0.4 /usr/sbin/httpd -DFOREGROUND
+16876  9599  0.7  0.4 /usr/sbin/httpd -DFOREGROUND
+16891  9599  0.7  0.3 /usr/sbin/httpd -DFOREGROUND
+16731  9599  0.6  0.4 /usr/sbin/httpd -DFOREGROUND
+16887  9599  0.6  0.3 /usr/sbin/httpd -DFOREGROUND
+16890  9599  0.6  0.3 /usr/sbin/httpd -DFOREGROUND
+16884  9599  0.5  0.3 /usr/sbin/httpd -DFOREGROUND
+  932     1  0.1  0.0 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]",backend3,192.168.31.23,2025-10-17 10:06:51
+6.0,94.0,7.9,1998,157,6.0,50.0,3.0,121,Recursos OK,"PID  PPID %CPU %MEM CMD
+ 6134  1051 12.0  0.3 sshd: root@notty
+  694     1  0.1  0.4 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",phpMyAdmin,192.168.0.16,2025-10-17 10:06:51
+Fallo de conexión: invalid literal for int() with base 10: '',,,,,,,,,,,Pandora,192.168.0.67,2025-10-17 10:06:51
+3.0,97.0,8.5,15885,1345,88.4,490.0,433.0,105,Disco >80%,"PID  PPID %CPU %MEM CMD
+16547   928 17.0  0.0 sshd: monitoreo [priv]
+11103 10888  1.8  6.9 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --log-error=/var/log/mysqld.log --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/lib/mysql/mysql.sock
+16551 16547  1.0  0.0 sshd: monitoreo@notty
+16185     2  0.1  0.0 [kworker/1:0H]
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",Ganimedes,192.168.0.22,2025-10-17 10:06:51
+3.0,97.0,8.6,15729,1357,37.2,43.0,16.0,142,Recursos OK,"PID  PPID %CPU %MEM CMD
+13649  2440 17.0  0.0 sshd: monitoreo [priv]
+13654 13649  1.0  0.0 sshd: monitoreo@notty
+ 8301     1  0.2  6.4 /opt/jdks/jdk1.7.0_80/bin/java -Djava.util.logging.config.file=/srv/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Duser.timezone=America/Santiago -Djava.awt.headless=true -Xms1g -Xmx2g -XX:MaxPermSize=1g -Djava.security.auth.login.config=/srv/tomcat/conf/LoginSq_v0.1.3.conf -Djdk.tls.client.protocols=TLSv1.2 -Dhttps.protocols=TLSv1.2 -Djdk.tls.ephemeralDHKeySize=2048 -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dignore.endorsed.dirs= -classpath /srv/tomcat/bin/bootstrap.jar:/srv/tomcat/bin/tomcat-juli.jar -Dcatalina.base=/srv/tomcat -Dcatalina.home=/srv/tomcat -Djava.io.tmpdir=/srv/tomcat/temp org.apache.catalina.startup.Bootstrap start
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",Telesto,192.168.0.25,2025-10-17 10:06:51
+5.0,95.0,12.1,15885,1915,72.5,4086.0,2964.0,184,Recursos OK,"PID  PPID %CPU %MEM CMD
+14361  1140 17.0  0.0 sshd: monitoreo [priv]
+14365 14361  1.0  0.0 sshd: monitoreo@notty
+ 1667  1246  0.1  9.9 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --log-error=/var/log/mysqld.log --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/lib/mysql/mysql.sock
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",Tetis,192.168.0.91,2025-10-17 10:06:51
+2.0,98.0,11.2,15729,1760,24.4,41.0,10.0,160,Recursos OK,"PID  PPID %CPU %MEM CMD
+17035  1912 17.0  0.0 sshd: monitoreo [priv]
+17039 17035  1.0  0.0 sshd: monitoreo@notty
+10719     1  0.6  8.1 /opt/jres/jdk1.6.0_45/bin/java -Djava.util.logging.config.file=/srv/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Duser.timezone=America/Santiago -Djava.awt.headless=true -Xms1g -Xmx6g -XX:MaxPermSize=2g -Djava.security.auth.login.config=/srv/tomcat/conf/LoginSq_v0.1.3.conf -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false -Djava.rmi.server.hostname=temisto.superir.cl -Dcom.sun.management.jmxremote.local.only=false -Djdk.tls.ephemeralDHKeySize=2048 -Djava.endorsed.dirs=/srv/tomcat/endorsed -classpath /srv/tomcat/bin/bootstrap.jar -Dcatalina.base=/srv/tomcat -Dcatalina.home=/srv/tomcat -Djava.io.tmpdir=/srv/tomcat/temp org.apache.catalina.startup.Bootstrap start
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",Temisto,192.168.0.23,2025-10-17 10:06:51
+4.2,95.8,68.7,15885,10915,6.0,50.0,3.0,145,Recursos OK,"PID  PPID %CPU %MEM CMD
+16117  1287 28.0  0.0 sshd: monitoreo [priv]
+32445 32354  3.5 59.1 java -D[Standalone] -server -Duser.timezone=America/Santiago -Xms8192m -Xmx10240m -XX:MaxPermSize=6144m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.2,TLSv1.1 -Djdk.tls.client.protocols=TLSv1.2,TLSv1.1 -Ddeployment.security.SSLv3=false -Ddeployment.security.TLSv1=false -Ddeployment.security.TLSv1.1=true -Ddeployment.security.TLSv1.2=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+16121 16117  1.0  0.0 sshd: monitoreo@notty
+27839 27817  0.8  0.0 htop
+  867     1  0.1  0.0 /usr/bin/vmtoolsd
+  943     1  0.1  0.0 /usr/sbin/NetworkManager --no-daemon
+23944 23943  0.1  3.1 /home/superir/jdks/jdk-21.0.2/bin/java -jar /home/superir/mailSuperir/mailSuperir.jar
+32398 32397  0.1  1.7 /home/superir/jdks/jdk-21.0.2/bin/java -jar /home/superir/claveunicaClient/claveunicaclient.jar
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]",app3,192.168.31.102,2025-10-17 10:06:52
+13.0,87.0,4.4,3950,174,10.0,20.0,2.0,116,Recursos OK,"PID  PPID %CPU %MEM CMD
+26254  1058 46.0  0.1 sshd: monitoreo [priv]
+  697     1  0.1  0.2 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",correo.squiebras.gob.cl,192.168.0.20,2025-10-17 10:06:52
+1.0,99.0,18.2,23780,4326,340.0,10.0,34.0,234,Disco >80%,"PID  PPID %CPU %MEM CMD
+29102  1705  1.6  0.0 sshd: monitoreo [priv]
+29168 29159  1.0  0.0 ps -eo pid,ppid,%cpu,%mem,cmd --sort=-%cpu
+ 9268  9217  0.1  9.7 java -D[Standalone] -server -Xms6144m -Xmx8192m -XX:MaxPermSize=4096m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone -c standalone.xml -Duser.language=es
+    1     0  0.0  0.0 /sbin/init
+    2     0  0.0  0.0 [kthreadd]
+    3     2  0.0  0.0 [migration/0]
+    4     2  0.0  0.0 [ksoftirqd/0]
+    5     2  0.0  0.0 [stopper/0]
+    6     2  0.0  0.0 [watchdog/0]
+    7     2  0.0  0.0 [migration/1]
+    8     2  0.0  0.0 [stopper/1]
+    9     2  0.0  0.0 [ksoftirqd/1]
+   10     2  0.0  0.0 [watchdog/1]
+   11     2  0.0  0.0 [migration/2]",app1,192.168.31.105,2025-10-17 10:06:52
+6.2,93.8,10.3,5669,584,5.4,56.0,3.0,181,Recursos OK,"PID    PPID %CPU %MEM CMD
+ 268414       1  5.0  0.2 /usr/lib/systemd/systemd --user
+ 268409     821  2.0  0.2 sshd: monitoreo [priv]
+ 268276       2  0.1  0.0 [kworker/0:3-events]
+      1       0  0.0  0.2 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+      2       0  0.0  0.0 [kthreadd]
+      3       2  0.0  0.0 [rcu_gp]
+      4       2  0.0  0.0 [rcu_par_gp]
+      5       2  0.0  0.0 [slub_flushwq]
+      6       2  0.0  0.0 [netns]
+      8       2  0.0  0.0 [kworker/0:0H-events_highpri]
+     10       2  0.0  0.0 [mm_percpu_wq]
+     12       2  0.0  0.0 [rcu_tasks_kthre]
+     13       2  0.0  0.0 [rcu_tasks_rude_]
+     14       2  0.0  0.0 [rcu_tasks_trace]",Leda,192.168.0.24,2025-10-17 10:06:52
+100.0,0.0,42.7,16045,6859,82.6,46.0,38.0,235,Disco >80% | CPU >80%,"PID  PPID %CPU %MEM CMD
+15129 15088  2.0 31.7 java -D[Standalone] -server -Xms3072m -Xmx4096m -XX:MaxPermSize=2048m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+20271 20269  0.3  0.0 sshd: superir@pts/0
+20291 20272  0.1  0.0 tail -5000f /superir/servers/wildfly/standalone/log/server.log
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",App1testing,192.168.10.4,2025-10-17 10:06:52
+Fallo de conexión: [Errno None] Unable to connect to port 22 on 192.168.0.72,,,,,,,,,,,Ocean,192.168.0.72,2025-10-17 10:06:52
+2.0,98.0,3.8,7981,302,22.2,9.0,2.0,217,Recursos OK,"PID  PPID %CPU %MEM CMD
+ 3464  1171 16.0  0.0 sshd: monitoreo [priv]
+ 3468  3464  1.0  0.0 sshd: monitoreo@notty
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]
+   14     2  0.0  0.0 [ksoftirqd/1]",Testing Superir,192.168.10.14,2025-10-17 10:06:52
+5.0,95.0,15.3,7982,1224,88.9,99.0,88.0,180,Disco >80%,"PID  PPID %CPU %MEM CMD
+19549  1146 18.0  0.0 sshd: monitoreo [priv]
+19553 19549  1.0  0.0 sshd: monitoreo@notty
+ 1398  1165  0.4 12.8 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql --plugin-dir=/usr/lib64/mysql/plugin --log-error=/var/log/mysqld.log --pid-file=/var/run/mysqld/mysqld.pid --socket=/var/lib/mysql/mysql.sock
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   12     2  0.0  0.0 [watchdog/1]
+   13     2  0.0  0.0 [migration/1]",Db1,192.168.10.3,2025-10-17 10:06:52
+50.0,50.0,12.1,3906,472,6.1,115.0,7.0,169,Recursos OK,"PID    PPID %CPU %MEM CMD
+  99998     799  1.7  0.2 sshd: pisee [priv]
+  84365       1  0.0  1.0 /home/pisee/PISEE2_2025/NodoV2 start
+  99195       2  0.0  0.0 [kworker/0:1-events]
+     16       2  0.0  0.0 [rcu_preempt]
+  99620       2  0.0  0.0 [kworker/1:0-events]
+    417       1  0.0  0.6 /sbin/multipathd -d -s
+    586       1  0.0  0.2 /lib/systemd/systemd-networkd
+  99915       2  0.0  0.0 [kworker/u4:1-events_power_efficient]
+  99808       2  0.0  0.0 [kworker/u4:0-events_power_efficient]
+  99805       2  0.0  0.0 [kworker/u4:3-events_power_efficient]
+     34       2  0.0  0.0 [kcompactd0]
+      1       0  0.0  0.3 /sbin/init
+    375       1  0.0  0.4 /lib/systemd/systemd-journald
+  95602   95581  0.0  0.1 sshd: pisee@pts/0",Pisee Testing,192.168.10.30,2025-10-17 10:06:52
+56.1,43.9,50.3,23347,11752,57.1,56.0,32.0,191,Recursos OK,"PID  PPID %CPU %MEM CMD
+ 4715  1070 13.5  0.0 sshd: monitoreo [priv]
+22484 22440 11.5 47.4 java -D[Standalone] -server -Duser.timezone=America/Santiago -Xms8192m -Xmx10240m -XX:MaxPermSize=6144m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+ 4706 19131  1.5  0.0 /usr/sbin/httpd -DFOREGROUND
+22680 22606  0.7  0.0 htop
+ 4719  4715  0.5  0.0 sshd: monitoreo@notty
+ 4453 19131  0.4  0.0 /usr/sbin/httpd -DFOREGROUND
+  683     1  0.2  0.0 /usr/sbin/NetworkManager --no-daemon
+    9     2  0.1  0.0 [rcu_sched]
+  593     1  0.1  0.0 /usr/bin/vmtoolsd
+ 4419 19131  0.1  0.0 /usr/sbin/httpd -DFOREGROUND
+ 4697 19131  0.1  0.0 /usr/sbin/httpd -DFOREGROUND
+ 4709 19131  0.1  0.0 /usr/sbin/httpd -DFOREGROUND
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]",app4,163.247.126.31,2025-10-17 10:06:52
+7.0,93.0,8.1,1999,161,22.7,22.0,5.0,93,Recursos OK,"PID  PPID %CPU %MEM CMD
+  534     1  0.1  0.5 /usr/sbin/NetworkManager --no-daemon
+20241     1  0.1  0.2 /usr/bin/vmtoolsd
+    1     0  0.0  0.1 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]
+   11     2  0.0  0.0 [watchdog/0]
+   13     2  0.0  0.0 [kdevtmpfs]
+   14     2  0.0  0.0 [netns]
+   15     2  0.0  0.0 [khungtaskd]",Pollux,192.168.0.92,2025-10-17 10:06:52
+2.2,97.8,54.1,15735,8512,6.3,191.0,12.0,334,Recursos OK,"PID    PPID %CPU %MEM CMD
+4120553       1  7.0  0.0 /usr/lib/systemd/systemd --user
+4028425 4028419  5.9  5.8 sidekiq 7.1.6 queues:default,mailers [0 of 20 busy]
+4120548     948  3.0  0.0 sshd: monitoreo [priv]
+   1121    1072  1.3  2.7 /opt/gitlab/embedded/bin/prometheus --web.listen-address=localhost:9090 --storage.tsdb.path=/var/opt/gitlab/prometheus/data --config.file=/var/opt/gitlab/prometheus/prometheus.yml
+   1088    1070  1.0  0.2 /opt/gitlab/embedded/bin/ruby /opt/gitlab/embedded/bin/gitlab-exporter web -c /var/opt/gitlab/gitlab-exporter/gitlab-exporter.yml
+4120563 4120548  1.0  0.0 sshd: monitoreo@notty
+   1086    1082  0.8  0.1 /opt/gitlab/embedded/bin/postgres_exporter --no-collector.stat_user_tables --collector.postmaster --web.listen-address=localhost:9187 --extend.query-path=/var/opt/gitlab/postgres-exporter/queries.yaml
+4028427 4028419  0.6  0.4 sidekiq_exporter
+   1125    1071  0.5  0.1 /opt/gitlab/embedded/bin/redis_exporter --web.listen-address=localhost:9121 --redis.addr=unix:///var/opt/gitlab/redis/redis.socket
+   1100    1055  0.4  0.1 /opt/gitlab/embedded/bin/redis-server unixsocket:/var/opt/gitlab/redis/redis.socket
+   1659    1114  0.4  0.4 postgres: gitlab-psql gitlabhq_production [local] idle
+   1329    1111  0.3  1.5 /opt/gitlab/embedded/bin/gitaly serve /var/opt/gitlab/gitaly/config.toml
+   1667    1114  0.2  0.2 postgres: gitlab gitlabhq_production [local] idle
+2244451    1074  0.2  6.5 puma: cluster worker 4: 1074 [gitlab-puma-worker]",Tione.superir.cl,192.168.0.114,2025-10-17 10:06:52
+8.7,91.3,87.0,11443,9951,20.0,50.0,10.0,153,RAM >80%,"PID  PPID %CPU %MEM CMD
+13140  1292  9.0  0.0 sshd: monitoreo [priv]
+20117 20073  6.6 82.1 java -D[Standalone] -server -Duser.timezone=America/Santiago -Xms8192m -Xmx10240m -XX:MaxPermSize=6144m -Djava.net.preferIPv4Stack=true -Duser.language=es -Dhttps.protocols=TLSv1.1,TLSv1.2 -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Dorg.jboss.boot.log.file=/home/superir/servers/wildfly/standalone/log/server.log -Dlogging.configuration=file:/home/superir/servers/wildfly/standalone/configuration/logging.properties -jar /home/superir/servers/wildfly/jboss-modules.jar -mp /home/superir/servers/wildfly/modules org.jboss.as.standalone -Djboss.home.dir=/home/superir/servers/wildfly -Djboss.server.base.dir=/home/superir/servers/wildfly/standalone
+13144 13140  1.0  0.0 sshd: monitoreo@notty
+19771 19741  0.6  0.0 htop
+  851     1  0.1  0.0 /usr/bin/vmtoolsd
+  943     1  0.1  0.0 /usr/sbin/NetworkManager --no-daemon
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 22
+    2     0  0.0  0.0 [kthreadd]
+    4     2  0.0  0.0 [kworker/0:0H]
+    6     2  0.0  0.0 [ksoftirqd/0]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [lru-add-drain]",app2,192.168.31.101,2025-10-17 10:06:53
+0.2,99.8,10.7,15886,1700,54.5,22.0,12.0,193,Recursos OK,"PID  PPID %CPU %MEM CMD
+19796  1206  3.5  0.0 sshd: monitoreo [priv]
+ 2482  1307  0.5  9.4 /usr/sbin/mysqld --basedir=/usr --datadir=/var/lib/mysql/data --plugin-dir=/usr/lib64/mysql/plugin --user=mysql --log-error=/var/lib/mysql/log/mysql-error.log --open-files-limit=65535 --pid-file=/var/lib/mysql/mysql.pid --socket=/var/lib/mysql/mysql.sock
+    1     0  0.0  0.0 /usr/lib/systemd/systemd --switched-root --system --deserialize 21
+    2     0  0.0  0.0 [kthreadd]
+    3     2  0.0  0.0 [ksoftirqd/0]
+    5     2  0.0  0.0 [kworker/0:0H]
+    7     2  0.0  0.0 [migration/0]
+    8     2  0.0  0.0 [rcu_bh]
+    9     2  0.0  0.0 [rcu_sched]
+   10     2  0.0  0.0 [watchdog/0]
+   11     2  0.0  0.0 [watchdog/1]
+   12     2  0.0  0.0 [migration/1]
+   13     2  0.0  0.0 [ksoftirqd/1]
+   15     2  0.0  0.0 [kworker/1:0H]",DB01_RECOVERY,192.168.0.59,2025-10-17 10:06:53
+Fallo de conexión: [Errno None] Unable to connect to port 22 on 192.168.0.7,,,,,,,,,,,Surtur,192.168.0.7,2025-10-17 10:06:53
+25.0,75.0,10.6,7932,838,5.7,194.0,11.0,173,Recursos OK,"PID    PPID %CPU %MEM CMD
+ 744871       1 13.1  0.1 /lib/systemd/systemd --user
+ 744868    2618  5.4  0.1 sshd: monitoreo [priv]
+    912       1  0.1  0.1 /usr/bin/vmtoolsd
+ 482908  482907  0.0  0.5 /home/pisee/SUPERIR/NodoV2 start
+     16       2  0.0  0.0 [rcu_preempt]
+    384       1  0.0  0.3 /sbin/multipathd -d -s
+ 727774       2  0.0  0.0 [kworker/2:1-events]
+ 743196       2  0.0  0.0 [kworker/0:3-cgroup_destroy]
+    847       1  0.0  0.0 ovsdb-server /etc/openvswitch/conf.db -vconsole:emer -vsyslog:err -vfile:info --remote=punix:/var/run/openvswitch/db.sock --private-key=db:Open_vSwitch,SSL,private_key --certificate=db:Open_vSwitch,SSL,certificate --bootstrap-ca-cert=db:Open_vSwitch,SSL,ca_cert --no-chdir --log-file=/var/log/openvswitch/ovsdb-server.log --pidfile=/var/run/openvswitch/ovsdb-server.pid --detach
+ 744592       2  0.0  0.0 [kworker/0:1-events]
+   1569       1  0.0  1.9 /usr/libexec/fwupd/fwupd
+ 744774       2  0.0  0.0 [kworker/u8:0-events_unbound]
+ 744456       2  0.0  0.0 [kworker/u8:2-events_unbound]
+ 356108       1  0.0  0.5 /usr/lib/snapd/snapd",Pisee,163.247.126.110,2025-10-17 10:06:54
+Fallo de conexión: [Errno None] Unable to connect to port 22 on 192.168.0.44,,,,,,,,,,,Prometheus,192.168.0.44,2025-10-17 10:06:54

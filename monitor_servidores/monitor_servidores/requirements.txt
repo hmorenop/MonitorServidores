@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+paramiko
+streamlit-autorefresh
+python-dotenv

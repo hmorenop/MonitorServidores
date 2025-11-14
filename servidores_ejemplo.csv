@@ -1,0 +1,5 @@
+Nombre,IP,Puerto,Usuario,Pass,Observacion,Conexion
+Servidor Web Principal,192.168.1.10,22,user,pass,Servidor web Apache,D
+Servidor de Base de Datos,192.168.1.11,22,user,pass,Servidor MySQL,D
+Servidor de Aplicaciones,10.0.1.5,22,user,pass,Servidor de aplicaciones Java,B
+Servidor Bastion,203.0.113.1,22,bastion_user,bastion_pass,bastion,D

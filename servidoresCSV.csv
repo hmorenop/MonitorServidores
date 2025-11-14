@@ -1,0 +1,29 @@
+Nombre,IP,IP v2,IP v3,Puerto,Usuario,Pass,Observacion,Conexion
+bastion1,163.247.126.12,,,2121,monitoreo,"FGTYh76.,IJ#nbu89$",bastion,B
+app1,,192.168.31.105,192.168.31.100,22,monitoreo,"FGTYh76.,IJ#nbu89$",postifx,B
+app2,,,192.168.31.101,22,monitoreo,"FGTYh76.,IJ#nbu89$",boletin,B
+app3,,,192.168.31.102,22,monitoreo,"FGTYh76.,IJ#nbu89$",AEI-postulacion,B
+app4,163.247.126.31,163.247.126.32,192.168.31.103,5477,monitoreo,"FGTYh76.,IJ#nbu89$","",B
+backend3,192.168.31.23,,,22,monitoreo,"QwThb,2RrJCXxKeE8q","",B
+Tetis,192.168.0.91,,,22,monitoreo,"P72.,e27a3Sd","documental history",D
+Ocean,192.168.0.72,,,22,monitoreo,"P72.,e27a3Sd","Slave de tetis",D
+correo.squiebras.gob.cl,192.168.0.20,,,22,monitoreo,"P72.,e27a3Sd","Correo Squiebras",D
+gestionIp,192.168.0.21,,,22,monitoreo,"P72.,e27a3Sd","Sistema Administrador de Claves",D
+Ganimedes,192.168.0.22,,,22,monitoreo,"P72.,e27a3Sd","Producción MySQL",D
+Temisto,192.168.0.23,,,22,monitoreo,"P72.,e27a3Sd","Producción Tomcat 6",D
+Telesto,192.168.0.25,,,22,monitoreo,"P72.,e27a3Sd","Servidor Tomcat 7.0.109 Superir server",D
+Narvi,192.168.0.2,,,22,monitoreo,"P72.,e27a3Sd",Intranet,D
+Surtur,192.168.0.7,,,22,monitoreo,"P72.,e27a3Sd","autoconsulta responsive",D
+phpMyAdmin,192.168.0.16,,,22,root,"HrcbAzFksvT9sGNW","Para diccionario de datos",D
+Leda,192.168.0.24,,,22,monitoreo,"P72.,e27a3Sd","Apache2 Php8.3",D
+Prometheus,192.168.0.44,,,22,root,"HrcbAzFksvT9sGNW","eth0 - Management NIC",D
+Testing Superir,192.168.10.14,,,22,monitoreo,"P72.,e27a3Sd",testing.superir.cl,D
+Pandora,192.168.0.67,22,,,root,"Sac01Bf.,","Pandora_Xen_Server",D
+Tione.superir.cl,192.168.0.114,,,22,monitoreo,"P72.,e27a3Sd","GitLab Produccion",D
+App1testing,192.168.10.4,,,22,monitoreo,"P72.,e27a3Sd","wildfly y cms. Pagina web testing y boletin",D
+Db1,192.168.10.3,,,22,monitoreo,"P72.,e27a3Sd","db boletin",D
+Pollux,192.168.0.92,,,22,monitoreo,"P72.,e27a3Sd",infodoc,D
+DB01_RECOVERY,192.168.0.59,,,22,monitoreo,"P72.,e27a3Sd","Replica Tetis V2",D
+Pisee Testing,192.168.10.30,,,22,pisee,"P72.,e27a3Sd","Testing PISEE",D
+Pisee,163.247.126.110,,,22,monitoreo,"QwThb,2RrJCXxKeE8q","Maquina PISEE",D
+Monitoreo,192.168.0.81,,,22,monitoreo,"P72.,e27a3Sd","Monitoreo",D
